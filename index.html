@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HV Sistemas & Soluciones</title>
+  
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-tech" id="mainNavbar">
+    <div class="container">
+      <a class="brand-wrap" href="#inicio">
+        <div class="logo-box"><img src="logo.png" alt="logo" width="100%"></div>
+        <div class="brand-text">
+          <strong>HV</strong>
+          <span>Sistemas & Soluciones</span>
+        </div>
+      </a>
+
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+        <ul class="navbar-nav align-items-lg-center gap-lg-2 me-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+        
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO / INICIO -->
+  <section class="hero-section" id="inicio">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="hero-content">
+            
+
+            <h1 class="hero-title">
+              Desarrollamos el <span class="gradient-text">Software</span> 
+              que tu negocio necesita.
+            </h1>
+
+            <p class="hero-subtitle">
+              Creamos aplicaciones y sistemas integrales que optimizan tus procesos, sin importar el rubro.
+            </p>
+
+            <div class="hero-actions" >
+              <a href="#proyectos" class="btn-primary-tech">Ver proyectos</a>
+              <a href="#contacto" class="btn-secondary-tech">Solicitar información</a>
+            </div>
+
+            <div class="hero-metrics" hidden>
+              <div class="metric-card">
+                <h4>UI</h4>
+                <p>Diseño visual de alto impacto</p>
+              </div>
+              <div class="metric-card">
+                <h4>UX</h4>
+                <p>Navegación clara y fluida</p>
+              </div>
+              <div class="metric-card">
+                <h4>WEB</h4>
+                <p>Estructura lista para escalar</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 gy-1">
+          <div class="hero-visual">
+            <div class="visual-stage">
+              <div class="glow-ring"></div>
+              <div class="grid-sphere"></div>
+              <div class="pulse-orb"></div>
+
+              <div class="floating-panel main-panel">
+                <div class="panel-line lg"></div>
+                <div class="panel-line md"></div>
+                <div class="panel-line sm"></div>
+                <div class="panel-grid">
+                  <div class="panel-box"></div>
+                  <div class="panel-box"></div>
+                  <div class="panel-box"></div>
+                  <div class="panel-box"></div>
+                </div>
+              </div>
+
+              <div class="floating-panel side-panel">
+                <div class="panel-line lg"></div>
+                <div class="panel-line md"></div>
+                <div class="panel-line sm"></div>
+              </div>
+
+              <div class="mini-panel top-right">
+                <strong>+50</strong>
+                <span>Proyectos entregados</span>
+              </div>
+
+              <div class="mini-panel bottom-left">
+                <strong>+30</strong>
+                <span>Clientes vigentes</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator"></div>
+  </section>
+
+  <!-- PLACEHOLDER SECTIONS -->
+  <section id="servicios" class="services-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">
+          <span class="tag-dot"></span>
+          Soluciones principales
+        </div>
+        <h2 class="section-title">Servicios diseñados para tu empresa, negocio o emprendimiento</h2>
+        <p class="section-text">
+          Te ofrecemsos lo que necesitas para crecer digitalmente.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <article class="service-card" style="animation: fadeUp 0.9s ease 0.05s both;">
+            <div class="service-top">
+              <div class="service-icon"><img src="development.png" width="100%"></div>
+              <div class="service-chip">Frontend + Backend</div>
+            </div>
+            <h3 class="service-title">Desarrollo Web</h3>
+            <p class="service-description">
+              Soluciones web modernas, escalables y orientadas a resultados.
+            </p>
+            <ul class="service-list">
+              <li>Aplicaciones web completas e integrales</li>
+              <li>Sistemas de facturación electrónica</li>
+              <li>Software a medida</li>
+            </ul>
+            
+          </article>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <article class="service-card" style="animation: fadeUp 0.9s ease 0.18s both;">
+            <div class="service-top">
+              <div class="service-icon"><img src="diseno.png" width="100%"></div>
+              <div class="service-chip">UI + UX</div>
+            </div>
+            <h3 class="service-title">Diseño Web</h3>
+            <p class="service-description">
+              Interfaces atractivas, claras y alineadas con una tu marca.
+            </p>
+            <ul class="service-list">
+              <li>Sitios corporativos y landing pages</li>
+              <li>Diseño de interfaces modernas</li>
+              <li>Prototipos y experiencia de usuario</li>
+            </ul>
+            
+          </article>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <article class="service-card" style="animation: fadeUp 0.9s ease 0.31s both;">
+            <div class="service-top">
+              <div class="service-icon"><img src="informacion.png" width="100%"></div>
+              <div class="service-chip">Soporte continuo</div>
+            </div>
+            <h3 class="service-title">Soporte Técnico</h3>
+            <p class="service-description">
+              Mantenimiento, acompañamiento y resolución ágil.
+            </p>
+            <ul class="service-list">
+              <li>Corrección de incidencias</li>
+              <li>Mantenimiento y optimización</li>
+              <li>Asistencia técnica y seguimiento</li>
+            </ul>
+            
+          </article>
+        </div>
+      </div>
+
+      <div class="services-bottom-panel" style="animation: fadeUp 0.9s ease 0.42s both;" hidden>
+        <div>
+          <strong>Bloque listo para crecer</strong><br>
+          <span>Después podemos sumar iconos reales, mockups, tabs, counters o efectos más avanzados.</span>
+        </div>
+        <a href="#contacto" class="btn btn-nav-contact">Hablemos de tu proyecto</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyectos" class="projects-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">
+          <span class="tag-dot"></span>
+          Casos y soluciones
+        </div>
+        <h2 class="section-title">Proyectos que se adaptan a diferentes negocios y necesidades reales</h2>
+        <p class="section-text">
+          Para esta sección armé una estructura donde el protagonista es cada solución. Debajo se puede mostrar el tipo de negocio al que va dirigida y dejar espacio para clientes reales, nombres o logos más adelante.
+        </p>
+      </div>
+  
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <article class="project-card" style="animation: fadeUp 0.9s ease 0.05s both;">
+            <div class="project-visual">
+              <div class="project-number">01</div>
+              <div class="project-screen">
+                <div class="project-screen-top"><span></span><span></span><span></span></div>
+                <div class="project-layout">
+                  <div class="project-layout-main">
+                    <div class="project-block lg"></div>
+                    <div class="project-block md"></div>
+                    <div class="project-block sm"></div>
+                    <div class="project-mini-grid">
+                      <div class="project-mini-box"></div>
+                      <div class="project-mini-box"></div>
+                      <div class="project-mini-box"></div>
+                      <div class="project-mini-box"></div>
+                    </div>
+                  </div>
+                  <div class="project-layout-side">
+                    <div class="project-block md"></div>
+                    <div class="project-block sm"></div>
+                    <div class="project-mini-grid">
+                      <div class="project-mini-box"></div>
+                      <div class="project-mini-box"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-badges">
+                <span class="project-badge">Multiplataforma</span>
+                <span class="project-badge">Productividad</span> 
+                <span class="project-badge">Transformacion Digital</span>
+              </div>
+              <h3 class="project-title">Business Sys</h3>
+              <p class="project-description">
+                Solución robusta, moderna y adaptable a diferentes procesos operativos o comerciales. Sistema enfocada en productividad y control.
+              </p>
+              <div class="project-details">
+                <div class="project-detail">
+                  <strong>Tipo de negocio</strong>
+                  <span>Todo</span>
+                </div>
+                <div class="project-detail">
+                  <strong>Clientes que usan esta solución</strong>
+                  <span></span>
+                </div>
+              </div>
+              <div class="project-clients">
+                <span class="project-client-pill">Clínica San Pedro</span>
+                <span class="project-client-pill">Criollo y Grill La Doce</span>
+                <span class="project-client-pill">360 Sport Center</span>
+                <span class="project-client-pill">Todoalum</span>
+                <span class="project-client-pill">Distribuidora del Sur</span>
+              </div>
+            </div>
+          </article>
+        </div>
+  
+        <div class="col-lg-6">
+          <article class="project-card" style="animation: fadeUp 0.9s ease 0.16s both;">
+            <div class="project-visual">
+              <div class="project-number">02</div>
+              <div class="project-screen">
+                <div class="project-screen-top"><span></span><span></span><span></span></div>
+                <div class="project-layout">
+                  <div class="project-layout-main">
+                    <div class="project-block lg"></div>
+                    <div class="project-block md"></div>
+                    <div class="project-mini-grid">
+                      <div class="project-mini-box"></div>
+                      <div class="project-mini-box"></div>
+                      <div class="project-mini-box"></div>
+                      <div class="project-mini-box"></div>
+                    </div>
+                  </div>
+                  <div class="project-layout-side">
+                    <div class="project-block lg"></div>
+                    <div class="project-block sm"></div>
+                    <div class="project-block sm"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-badges">
+                <span class="project-badge">Facturación Electrónica</span>
+                <span class="project-badge">Contabilidad Digital</span>
+                <span class="project-badge">Software Para Empresas</span>
+              </div>
+              <h3 class="project-title">Business Sys 2.0 CV</h3>
+              <p class="project-description">
+                Solución orientada a ventas, facturación de productos y servicios. Certificada por impuestos nacionales.
+              </p>
+              <div class="project-details">
+                <div class="project-detail">
+                  <strong>Tipo de negocio</strong>
+                  <span>Compra / Venta</span>
+                </div>
+                <div class="project-detail">
+                  <strong>Clientes que usan esta solución</strong>
+                  <span></span>
+                </div>
+              </div>
+              <div class="project-clients">
+                <span class="project-client-pill">Print Office SRL</span>
+                <span class="project-client-pill">Criollo y Grill La Doce</span>
+                <span class="project-client-pill">360 Sport Center</span>
+                <span class="project-client-pill">Officeworld SRL</span>
+                <span class="project-client-pill">La casa del Chiwalo</span>
+                <span class="project-client-pill">Ferro Wil</span>
+                <span class="project-client-pill">Llantas y repuestos GUARDIA</span>
+              </div>
+            </div>
+          </article>
+        </div>
+  
+        <div class="col-lg-6">
+          <article class="project-card" style="animation: fadeUp 0.9s ease 0.27s both;">
+            <div class="project-visual">
+              <div class="project-number">03</div>
+              <div class="project-screen">
+                <div class="project-screen-top"><span></span><span></span><span></span></div>
+                <div class="project-layout">
+                  <div class="project-layout-main">
+                    <div class="project-block lg"></div>
+                    <div class="project-block lg"></div>
+                    <div class="project-block sm"></div>
+                    <div class="project-mini-grid">
+                      <div class="project-mini-box"></div>
+                      <div class="project-mini-box"></div>
+                    </div>
+                  </div>
+                  <div class="project-layout-side">
+                    <div class="project-mini-grid">
+                      <div class="project-mini-box"></div>
+                      <div class="project-mini-box"></div>
+                      <div class="project-mini-box"></div>
+                      <div class="project-mini-box"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-badges">
+                <span class="project-badge">Business Intelligence</span>
+                <span class="project-badge">Conversión</span>
+              </div>
+              <h3 class="project-title">S.A.B.I.</h3>
+              <p class="project-description">
+                Solución que gestiona propiedades, contratos, mantenimiento y pagos de manera eficiente, todo desde una plataforma centralizada.
+              </p>
+              <div class="project-details">
+                <div class="project-detail">
+                  <strong>Tipo de negocio</strong>
+                  <span>Constructoras / Inmobiliarias</span>
+                </div>
+                <div class="project-detail">
+                  <strong>Clientes que usan esta solución</strong>
+                  <span></span>
+                </div>
+              </div>
+              <div class="project-clients">
+                <span class="project-client-pill">ACMT S.R.L.</span>
+                <span class="project-client-pill">Freedom Desarrollo Inmobiliario</span>
+                <span class="project-client-pill">Bergdor S.R.L.</span>
+              </div>
+            </div>
+          </article>
+        </div>
+  
+        <div class="col-lg-6">
+          <article class="project-card" style="animation: fadeUp 0.9s ease 0.38s both;">
+            <div class="project-visual">
+              <div class="project-number">04</div>
+              <div class="project-screen">
+                <div class="project-screen-top"><span></span><span></span><span></span></div>
+                <div class="project-layout">
+                  <div class="project-layout-main">
+                    <div class="project-block lg"></div>
+                    <div class="project-block md"></div>
+                    <div class="project-block sm"></div>
+                  </div>
+                  <div class="project-layout-side">
+                    <div class="project-mini-grid">
+                      <div class="project-mini-box"></div>
+                      <div class="project-mini-box"></div>
+                      <div class="project-mini-box"></div>
+                      <div class="project-mini-box"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-badges">
+                <span class="project-badge">Soporte / Mantenimiento</span>
+                <span class="project-badge">Continuidad</span>
+              </div>
+              <h3 class="project-title">Sitios y Aplicaciones Web</h3>
+              <p class="project-description">
+                Vitrina abierta 24/7 que proyecta profesionalismo, exhibe servicios / productos y conecta con clientes, sin fronteras ni horarios.
+              </p>
+              <div class="project-details">
+                <div class="project-detail">
+                  <strong>Tipo de negocio</strong>
+                  <span>E-comerce / Educación / Salud / Servicios</span>
+                </div>
+                <div class="project-detail">
+                  <strong>Clientes que usan esta solución</strong>
+                  <span>Espacio editable</span>
+                </div>
+              </div>
+              <div class="project-clients">
+                <span class="project-client-pill">Top House Bolivia</span>
+                <span class="project-client-pill">Caprinos campo de vida</span>
+                <span class="project-client-pill">Clínica San Pedro</span>
+                <span class="project-client-pill">Laboratorio Bioclin</span>
+                <span class="project-client-pill">JDB Lab Tecno Equip</span>
+                <span class="project-client-pill">Academia EduBo</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+  
+      <div class="projects-note" style="animation: fadeUp 0.9s ease 0.5s both;" hidden>
+        <strong style="color:#fff;">Recomendación de estructura:</strong> conviene mostrar primero el
+        <span style="color:#fff;">nombre o tipo de proyecto</span>, luego el
+        <span style="color:#fff;">tipo de negocio que representa</span>, y finalmente dejar una línea sutil para
+        <span style="color:#fff;">clientes, empresas o logos</span>. Así la sección se ve sólida incluso si algunos proyectos todavía no tienen clientes públicos para exhibir.
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros" class="tech-about-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">
+          <span class="tag-dot"></span>
+          Nosotros
+        </div>
+        <h2 class="section-title">
+          Construimos soluciones digitales con visión, diseño y tecnología
+        </h2>
+      </div>
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="tech-about-content">
+            
+            <p class="tech-about-text">
+              Somos una organización del área de tecnologías de información con 6 años de experiencia. Nuestro objetivo es el transformar ideas y necesidades tangibles,
+               en soluciones tecnológicas apropiadas para generar valor para nuestros clientes, empresas y profesionales particulares.
+            </p>
+  
+            <div class="tech-about-features">
+              <div class="tech-about-feature">
+                <div class="tech-about-feature-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                <div>
+                  <h4>Inversión Inteligente</h4>
+                  <p>Soluciones escalables con esquemas de pago flexibles, garantizando la mejor relación costo-beneficio para maximizar el retorno de tu inversión digital.</p>
+                </div>
+              </div>
+  
+              <div class="tech-about-feature">
+                <div class="tech-about-feature-icon"><i class="fas fa-chart-line"></i></div>
+                <div>
+                  <h4>Ejecución de Alto Rendimiento</h4>
+                  <p>Desarrollo basado en metodologías ágiles que garantizan entregas precisas, arquitecturas limpias y una experiencia de usuario orientada a la conversión.</p>
+                </div>
+              </div>
+  
+              <div class="tech-about-feature">
+                <div class="tech-about-feature-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                <div>
+                  <h4>Ecosistema de Innovación</h4>
+                  <p>Consultoría experta y soporte continuo para la evolución de tu plataforma, asegurando que tu tecnología crezca al ritmo de las demandas del mercado global.</p>
+                </div>
+              </div>
+            </div>
+  
+            <div class="tech-about-actions" hidden>
+              <a href="#contacto" class="tech-about-btn-primary">Trabaja con nosotros</a>
+              <a href="#proyectos" class="tech-about-btn-secondary">Ver proyectos</a>
+            </div>
+          </div>
+        </div>
+  
+        <div class="col-lg-6">
+          <div class="tech-about-visual-wrapper">
+            <div class="tech-about-glow"></div>
+  
+            <div class="tech-about-main-card">
+              <div class="tech-about-card-top">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+  
+              <div class="tech-about-card-body">
+                <img src="nosotros.jpg" width="100%" style="border-radius: 15px;">
+  
+               
+              </div>
+            </div>
+  
+            <div class="tech-about-floating-card tech-about-floating-card-one">
+              <strong>Innovación</strong>
+              <span>Desarrollo moderno y adaptable</span>
+            </div>
+  
+            <div class="tech-about-floating-card tech-about-floating-card-two">
+              <strong>Confianza</strong>
+              <span>Estructura profesional y escalable</span>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <div class="tech-about-bottom" hidden>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="tech-about-bottom-card">
+              <h4>Visión</h4>
+              <p>
+                Un bloque ideal para describir hacia dónde se dirige la empresa y qué tipo de impacto busca generar.
+              </p>
+            </div>
+          </div>
+  
+          <div class="col-md-4">
+            <div class="tech-about-bottom-card">
+              <h4>Metodología</h4>
+              <p>
+                Espacio para explicar el proceso de trabajo, la colaboración con clientes y la ejecución técnica.
+              </p>
+            </div>
+          </div>
+  
+          <div class="col-md-4">
+            <div class="tech-about-bottom-card">
+              <h4>Valor diferencial</h4>
+              <p>
+                Aquí puedes resaltar lo que hace única a la empresa frente a otras agencias o proveedores.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="tech-contact-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">
+          <span class="tag-dot"></span>
+          Contacto
+        </div>
+        <h2 class="section-title">
+          Conversemos sobre tu próximo proyecto digital
+        </h2>
+      </div>  
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-5">
+          <div class="tech-contact-info-card">
+            <div class="tech-contact-info-top">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+  
+            <div class="tech-contact-info-body">
+              <h3>Hagamos algo grande juntos.</h3>
+              <p>
+                Tu visión merece una plataforma a la altura. Estamos aquí para asesorarte y construir la tecnología que tu marca necesita para crecer.
+              </p>
+  
+              <div class="tech-contact-list">
+                <div class="tech-contact-item">
+                  <div class="tech-contact-icon"><i class="far fa-envelope"></i></div>
+                  <div>
+                    <h4>Correo</h4>
+                    <p>info@hvsistemasysoluciones.com</p>
+                  </div>
+                </div>
+  
+                <div class="tech-contact-item">
+                  <div class="tech-contact-icon"><i class="fas fa-mobile-alt"></i></div>
+                  <div>
+                    <h4>Teléfono</h4>
+                    <p>+591 76965168</p>
+                  </div>
+                </div>
+  
+                <div class="tech-contact-item">
+                  <div class="tech-contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                  <div>
+                    <h4>Ubicación</h4>
+                    <p>Cochabamba / Bolivia</p>
+                  </div>
+                </div>
+              </div>
+  
+              <div class="tech-contact-mini-cards" hidden>
+                <div class="tech-contact-mini-card">
+                  <strong>Web</strong>
+                  <span>Desarrollo a medida</span>
+                </div>
+                <div class="tech-contact-mini-card">
+                  <strong>UI/UX</strong>
+                  <span>Diseño moderno</span>
+                </div>
+                <div class="tech-contact-mini-card">
+                  <strong>Support</strong>
+                  <span>Asistencia técnica</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+  
+        <div class="col-lg-7">
+          <div class="tech-contact-form-card">
+            <div class="row g-3">
+              <div class="col-md-4">
+                <label class="tech-contact-form-label">Nombre</label>
+                <input type="text" class="form-control tech-contact-input" id="nombre" placeholder="Tu nombre">
+              </div>
+              
+              <div class="col-md-4">
+                <label class="tech-contact-form-label">Correo</label>
+                <input type="email" class="form-control tech-contact-input" id="correo" placeholder="tu@email.com">
+              </div>
+              
+              <div class="col-md-4">
+                <label class="tech-contact-form-label">Teléfono</label>
+                <input type="text" class="form-control tech-contact-input" id="telefono" placeholder="+00 000 000 000">
+              </div>
+              
+              <div class="col-12">
+                <label class="tech-contact-form-label">Mensaje</label>
+                <textarea class="form-control tech-contact-input tech-contact-textarea" id="mensaje" rows="6" placeholder="Cuéntanos brevemente sobre tu proyecto"></textarea>
+              </div>
+  
+              <div class="col-12">
+                <div class="tech-contact-actions">
+                  <button type="button" class="tech-contact-btn-primary" id="enviarWhatsapp">Enviar mensaje</button>
+                  <a target="_blank" href="https://wa.me/59176965168?text=Hola" class="tech-contact-btn-secondary">Nuevo chat</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <div class="tech-contact-bottom" hidden>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="tech-contact-bottom-card">
+              <h4>Respuesta rápida</h4>
+              <p>Espacio ideal para colocar tiempos de respuesta o proceso de contacto.</p>
+            </div>
+          </div>
+  
+          <div class="col-md-4">
+            <div class="tech-contact-bottom-card">
+              <h4>Canales múltiples</h4>
+              <p>Puedes integrar email, WhatsApp, llamadas o formularios según tu flujo comercial.</p>
+            </div>
+          </div>
+  
+          <div class="col-md-4">
+            <div class="tech-contact-bottom-card">
+              <h4>Primer diagnóstico</h4>
+              <p>Bloque perfecto para ofrecer una llamada, cotización o evaluación inicial.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="tech-footer">
+    <div class="container">
+      <div class="tech-footer-top">
+        <div class="tech-footer-brand">
+          <p>
+            Soluciones digitales en desarrollo web, diseño web y soporte técnico.
+          </p>
+        </div>
+  
+        <div class="tech-footer-socials">
+          <a href="https://www.facebook.com" target="_blank" class="tech-footer-social-link">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" class="tech-footer-social-link">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+  
+      <div class="tech-footer-bottom">
+        <p>© 2026 HV Sistemas & Soluciones. Todos los derechos reservados.</p>
+        <p>Diseñado para crecer contigo.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const navbar = document.getElementById('mainNavbar');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 30) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+  </script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const sections = document.querySelectorAll("section[id]");
+      const navLinks = document.querySelectorAll('.nav-link[href^="#"]');
+  
+      function activateMenuOnScroll() {
+        const scrollY = window.pageYOffset;
+        const navbarHeight = document.querySelector(".navbar")?.offsetHeight || 80;
+  
+        sections.forEach(section => {
+          const sectionTop = section.offsetTop - navbarHeight - 120;
+          const sectionHeight = section.offsetHeight;
+          const sectionId = section.getAttribute("id");
+  
+          if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+            navLinks.forEach(link => link.classList.remove("active"));
+            const activeLink = document.querySelector('.nav-link[href="#' + sectionId + '"]');
+            if (activeLink) activeLink.classList.add("active");
+          }
+        });
+      }
+  
+      activateMenuOnScroll();
+      window.addEventListener("scroll", activateMenuOnScroll);
+  
+      navLinks.forEach(link => {
+        link.addEventListener("click", function () {
+          navLinks.forEach(item => item.classList.remove("active"));
+          this.classList.add("active");
+        });
+      });
+    });
+  </script>
+  <script>
+    document.getElementById('enviarWhatsapp').addEventListener('click', function() {
+    // Obtener los valores del formulario
+    const nombre = document.getElementById('nombre').value;
+    const correo = document.getElementById('correo').value;
+    const telefono = document.getElementById('telefono').value;
+    const mensaje = document.getElementById('mensaje').value;
+  
+    // Crear el mensaje para WhatsApp
+    const mensajeWhatsApp = `👤 *Nombre:* ${nombre}\n✉️ *Correo:* ${correo}\n📱 *Teléfono:* ${telefono}\n📝 *Mensaje:* ${mensaje}`;
+
+  
+    // Crear el enlace de WhatsApp
+    const telefonoWhatsApp = "59176965168"; // Asegúrate de poner el número de teléfono correcto (con código de país)
+    const enlaceWhatsApp = `https://wa.me/${telefonoWhatsApp}?text=${encodeURIComponent(mensajeWhatsApp)}`;
+  
+    // Abrir el enlace en una nueva ventana
+    window.open(enlaceWhatsApp, '_blank');
+  });
+  </script>
+</body>
+</html>
